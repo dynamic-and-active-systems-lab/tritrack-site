@@ -1,0 +1,59 @@
+<svg width="322pt" height="466pt"
+ viewBox="0.00 0.00 322.00 466.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 461.64)">
+<title>TagLibraryCopy</title>
+<!-- library -->
+<g id="node1" class="node highlight">
+<title>library</title>
+<path fill="none" stroke="black" d="M235.8,-457.64C235.8,-457.64 12,-457.64 12,-457.64 6,-457.64 0,-451.64 0,-445.64 0,-445.64 0,-419.48 0,-419.48 0,-413.48 6,-407.48 12,-407.48 12,-407.48 235.8,-407.48 235.8,-407.48 241.8,-407.48 247.8,-413.48 247.8,-419.48 247.8,-419.48 247.8,-445.64 247.8,-445.64 247.8,-451.64 241.8,-457.64 235.8,-457.64"/>
+<text xml:space="preserve" text-anchor="middle" x="123.9" y="-435.21" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Tag Library</text>
+<text xml:space="preserve" text-anchor="middle" x="123.9" y="-420.21" font-family="Helvetica,Arial,sans-serif" font-size="13.00">your device&#39;s own list — never syncs</text>
+</g>
+<!-- projectA -->
+<g id="node2" class="node">
+<title>projectA</title>
+<path fill="none" stroke="black" d="M197.55,-343.98C197.55,-343.98 50.25,-343.98 50.25,-343.98 44.25,-343.98 38.25,-337.98 38.25,-331.98 38.25,-331.98 38.25,-305.82 38.25,-305.82 38.25,-299.82 44.25,-293.82 50.25,-293.82 50.25,-293.82 197.55,-293.82 197.55,-293.82 203.55,-293.82 209.55,-299.82 209.55,-305.82 209.55,-305.82 209.55,-331.98 209.55,-331.98 209.55,-337.98 203.55,-343.98 197.55,-343.98"/>
+<text xml:space="preserve" text-anchor="middle" x="123.9" y="-321.55" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Project A&#39;s tag</text>
+<text xml:space="preserve" text-anchor="middle" x="123.9" y="-306.55" font-family="Helvetica,Arial,sans-serif" font-size="13.00">its own row, own history</text>
+</g>
+<!-- library&#45;&gt;projectA -->
+<g id="edge1" class="edge">
+<title>library&#45;&gt;projectA</title>
+<path fill="none" stroke="black" d="M123.9,-407.06C123.9,-391.93 123.9,-372.27 123.9,-355.45"/>
+<polygon fill="black" stroke="black" points="127.4,-355.86 123.9,-345.86 120.4,-355.86 127.4,-355.86"/>
+<text xml:space="preserve" text-anchor="middle" x="165.15" y="-372.03" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Copy from library</text>
+</g>
+<!-- projectB -->
+<g id="node3" class="node">
+<title>projectB</title>
+<path fill="none" stroke="black" d="M197.55,-242.82C197.55,-242.82 50.25,-242.82 50.25,-242.82 44.25,-242.82 38.25,-236.82 38.25,-230.82 38.25,-230.82 38.25,-204.66 38.25,-204.66 38.25,-198.66 44.25,-192.66 50.25,-192.66 50.25,-192.66 197.55,-192.66 197.55,-192.66 203.55,-192.66 209.55,-198.66 209.55,-204.66 209.55,-204.66 209.55,-230.82 209.55,-230.82 209.55,-236.82 203.55,-242.82 197.55,-242.82"/>
+<text xml:space="preserve" text-anchor="middle" x="123.9" y="-220.39" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Project B&#39;s tag</text>
+<text xml:space="preserve" text-anchor="middle" x="123.9" y="-205.39" font-family="Helvetica,Arial,sans-serif" font-size="13.00">its own row, own history</text>
+</g>
+<!-- library&#45;&gt;projectB -->
+<g id="edge3" class="edge">
+<title>library&#45;&gt;projectB</title>
+<path fill="none" stroke="black" d="M185.74,-406.99C196.65,-400.38 207.03,-392.27 214.9,-382.48 226.05,-368.61 223.43,-361.6 225.9,-343.98 228.99,-321.9 235.96,-313.71 225.9,-293.82 216.73,-275.69 200.9,-260.87 184.4,-249.33"/>
+<polygon fill="black" stroke="black" points="186.74,-246.68 176.47,-244.09 182.88,-252.52 186.74,-246.68"/>
+<text xml:space="preserve" text-anchor="middle" x="272.39" y="-315.2" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Copy from library</text>
+</g>
+<!-- projectA&#45;&gt;projectB -->
+<!-- note -->
+<g id="node4" class="node note">
+<title>note</title>
+<polygon fill="none" stroke="black" points="221.18,-141.66 20.62,-141.66 20.62,0 227.18,0 227.18,-135.66 221.18,-141.66"/>
+<polyline fill="none" stroke="black" points="221.18,-141.66 221.18,-135.66"/>
+<polyline fill="none" stroke="black" points="227.18,-135.66 221.18,-135.66"/>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-121.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00">A copy is a separate row from the</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-107.63" font-family="Helvetica,Arial,sans-serif" font-size="11.00">moment it&#39;s made. Editing the library</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-94.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00">never reaches a project&#39;s copy on its</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-80.63" font-family="Helvetica,Arial,sans-serif" font-size="11.00">own — &quot;Apply this to your projects?&quot;</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-67.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00">after a library edit is asked every</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-53.63" font-family="Helvetica,Arial,sans-serif" font-size="11.00">time, and only an owner can accept it</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-40.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00">for their project. Editing a project&#39;s</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-26.63" font-family="Helvetica,Arial,sans-serif" font-size="11.00">copy never reaches the library or any</text>
+<text xml:space="preserve" text-anchor="start" x="35.03" y="-13.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00">other project either way.</text>
+</g>
+<!-- projectB&#45;&gt;note -->
+</g>
+</svg>

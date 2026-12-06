@@ -1,0 +1,82 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Data credits · TriTrack</title><meta name=description content="Where the maps, the elevation data and the time-zone boundaries in TriTrack come from, the credit each owner asks for, and the scripts that make the time-zone boundary file."><link rel=stylesheet href=/tritrack-site/style.css></head><body><header class=site><a class=brand href=/tritrack-site/>TriTrack</a><nav><a href=/tritrack-site/how-it-works/>How it works</a><a href=/tritrack-site/docs/>Guide</a><a href=/tritrack-site/support/>Support</a><a href=/tritrack-site/privacy/>Privacy</a></nav></header><main><article class=prose><h1>Data credits</h1><p>TriTrack is built on other people&rsquo;s data: the maps behind the bearings, the
+elevation that the viewshed reads, and the boundaries that suggest a project&rsquo;s
+time zone. This page names each one, says what TriTrack uses it for, and gives
+the credit its owner asks for. The same credits are in the app, under
+<b class=app-string>More</b>
+→ <b class=app-string>App Info</b>
+.</p><h2 id=maps>Maps</h2><p>TriTrack draws two kinds of map. <em>Online maps</em> are drawn while you have a
+connection, and are kept in the phone&rsquo;s memory only: nothing from them is saved.
+<em>Saved maps</em> are the ones downloaded for a project&rsquo;s area, and they are the
+only maps TriTrack stores on the phone. See
+<a href=../docs/comparing-bearings-on-the-map/#which-map-you-see>which map you see</a>
+and
+<a href=../docs/comparing-bearings-on-the-map/#downloading-map-tiles-for-offline-use>downloading map tiles for offline use</a>.</p><h3 id=saved-maps-maptiler>Saved maps: MapTiler</h3><p>A project&rsquo;s area downloads <em>Topo</em> and <em>Satellite</em> from MapTiler. The credit on
+every map that draws them is <b class=app-string>© MapTiler © OpenStreetMap contributors</b>
+,
+and App Info links to MapTiler&rsquo;s
+<a href=https://www.maptiler.com/copyright/>license and data sources</a> page and to the
+<a href=https://www.openstreetmap.org/copyright>OpenStreetMap copyright</a> page.</p><ul><li><em>The map data under Topo</em> is OpenStreetMap&rsquo;s, a community map, available under
+the <a href=https://opendatacommons.org/licenses/odbl/1-0/>Open Database License</a>
+(ODbL), and is turned into tiles with the OpenMapTiles project. MapTiler&rsquo;s
+page adds data that governments and cities release openly for some countries.</li><li><em>Satellite</em> imagery, as MapTiler lists it, contains datasets from NASA&rsquo;s
+Earth Observatory, NASA&rsquo;s Goddard Space Flight Center and Maxar, from
+MapTiler&rsquo;s own data, and from imagery that national, regional and city
+governments publish under open licenses. MapTiler&rsquo;s page names each one and
+its license; it is longer than is worth repeating here, and it is the page to
+read. <em>Read on 2026-12-05.</em></li></ul><h3 id=online-maps-in-the-united-states-usgs>Online maps in the United States: USGS</h3><p>Inside the United States the online map is The National Map, from the U.S.
+Geological Survey: USGS Topo for Terrain and USGS Imagery for Satellite. On the
+map the credit reads <b class=app-string>USGS The National Map</b>
+, and the full credit,
+one tap away, ends with <b class=app-string>Courtesy of the U.S. Geological Survey.</b>
+Imagery is credited to the U.S. Department of Agriculture and USGS. The
+<a href=https://www.usgs.gov/programs/national-geospatial-program/national-map>National Map</a>
+page has the rest, and the U.S. Geological Survey&rsquo;s work is in the public
+domain.</p><h3 id=online-maps-outside-the-united-states-esri>Online maps outside the United States: Esri</h3><p>Outside the United States the online map is Esri&rsquo;s: <em>Esri World Imagery</em> for
+Satellite and <em>Esri Outdoor</em> for Terrain. In the United States, Layers & Filters
+has a button to use Esri&rsquo;s instead of USGS&rsquo;s. Esri asks that its maps show
+<b class=app-string>Powered by Esri</b>
+, and TriTrack puts it at the right-hand end of the
+credit line on every map that draws one. The credit for the imagery is
+Esri, Vantor, Earthstar Geographics, and the GIS User Community, and for the
+outdoor map Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap
+contributors, and the GIS User Community. Esri&rsquo;s own page on
+<a href=https://developers.arcgis.com/documentation/esri-and-data-attribution/>its attribution</a>
+is the reference.</p><h3 id=which-places-count-as-the-united-states>Which places count as the United States</h3><p>Whether a map is in the United States, and so whether its online map is USGS&rsquo;s,
+is decided with an outline made with Natural Earth:
+<b class=app-string>Natural Earth. Free vector and raster map data @ naturalearthdata.com.</b>
+Natural Earth is in the public domain. Its page is
+<a href=https://www.naturalearthdata.com/>naturalearthdata.com</a>.</p><h2 id=elevation-data>Elevation data</h2><p>The viewshed and the elevation profile use elevation tiles hosted by Amazon Web
+Services and published by Tilezen, made from the sources below. The wording is
+Tilezen&rsquo;s own list of the credits it asks for
+(<a href=https://github.com/tilezen/joerd/blob/master/docs/attribution.md>its attribution page</a>),
+and it is the same list App Info shows. <em>Read against that page on 2026-12-05;
+the only difference is the semicolon this page and the app add after the
+sentence about ETOPO1, to keep the list&rsquo;s punctuation even.</em></p><ul><li><b class=app-string>ArcticDEM terrain data DEM(s) were created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691, and 1542736;</b></li><li><b class=app-string>Australia terrain data © Commonwealth of Australia (Geoscience Australia) 2017;</b></li><li><b class=app-string>Austria terrain data © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich;</b></li><li><b class=app-string>Canada terrain data contains information licensed under the Open Government Licence – Canada;</b></li><li><b class=app-string>Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers;</b></li><li><b class=app-string>Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration;</b></li><li><b class=app-string>Mexico terrain data source: INEGI, Continental relief, 2016;</b></li><li><b class=app-string>New Zealand terrain data Copyright 2011 Crown copyright (c) Land Information New Zealand and the New Zealand Government (All rights reserved);</b></li><li><b class=app-string>Norway terrain data © Kartverket;</b></li><li><b class=app-string>United Kingdom terrain data © Environment Agency copyright and/or database right 2015. All rights reserved;</b></li><li><b class=app-string>United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.</b></li></ul><h2 id=time-zone-boundaries>Time-zone boundaries</h2><p>When you start a project, TriTrack suggests its time zone from the boundaries
+published by
+<a href=https://github.com/evansiroky/timezone-boundary-builder>timezone-boundary-builder</a>,
+release 2026d: © OpenStreetMap contributors, available under the
+<a href=https://opendatacommons.org/licenses/odbl/1-0/>Open Database License (ODbL) 1.0</a>.
+See the <a href=https://www.openstreetmap.org/copyright>OpenStreetMap copyright</a> page
+for the credit. TriTrack carries a simplified copy of that data, in which no
+boundary edge has moved by more than 100 meters, and shares the copy under the
+same license. The scripts that make it from the original are on this page,
+below.</p><p>The creator of a project confirms the suggested zone, and can change it later,
+which is why a boundary being off by a hundred meters never decides anything
+alone.</p><h3 id=the-two-scripts>The two scripts</h3><p>The license asks that anyone who receives a derived database can also get the
+way it was made. These two files are that: the method of making the alterations
+(section 4.6 b of the ODbL). They are the same two files the app was built
+with, and a check on this site fails if they ever differ.</p><ul><li><a href=../time-zone-scripts/build.sh>build.sh</a>: downloads the pinned release of the
+original data, checks it against its fingerprint (SHA-256), simplifies every
+boundary with a pinned version of mapshaper so that no edge moves more than
+100 meters and neighbors stay neighbors, and runs the second script.</li><li><a href=../time-zone-scripts/encode.py>encode.py</a>: writes the simplified boundaries
+into the compact binary file the app reads. Its first lines describe the file
+format.</li></ul><p>Put them in a folder called <code>scripts/time_zone_boundaries/</code> inside a working
+folder of your own, with a folder called <code>assets/time_zones/</code> beside <code>scripts/</code>,
+and run <code>bash scripts/time_zone_boundaries/build.sh</code> from the working folder. It
+needs a shell, <code>curl</code>, <code>shasum</code>, <code>unzip</code>, Node with <code>npm</code>, and Python 3, and
+writes <code>assets/time_zones/boundaries.bin</code>. For the file itself, or for anything these
+two do not make clear, write to TriTrack support at
+<a href=mailto:michael.shafer@nau.edu>michael.shafer@nau.edu</a>.</p><p>The time-zone <em>rules</em> (when each zone changes its clocks) are a different
+thing: they come from the IANA time zone database and are not covered by the
+license above.</p></article></main><footer class=site><p>TriTrack — radio-telemetry field data collection.
+<a href=/tritrack-site/data-credits/>Data credits</a></p></footer></body></html>

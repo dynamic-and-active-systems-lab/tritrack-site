@@ -1,0 +1,108 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Comparing bearings on the map · TriTrack</title><meta name=description content="Stretching a bearing out to see where it actually crosses another one, and why a longer ray is a wider one."><link rel=stylesheet href=/tritrack-site/style.css></head><body><header class=site><a class=brand href=/tritrack-site/>TriTrack</a><nav><a href=/tritrack-site/how-it-works/>How it works</a><a href=/tritrack-site/docs/>Guide</a><a href=/tritrack-site/support/>Support</a><a href=/tritrack-site/privacy/>Privacy</a></nav></header><main><article class=prose><h1>Comparing bearings on the map</h1><p>Bearings from well-separated spots cross where the animal is, but the Map tab
+draws every ray at the same short length. You can drag a ray out to see the
+crossing. <em>Nothing on the map says this gesture exists</em>, so this page is where
+it is written down.</p><h2 id=stretch-a-bearing>Stretch a bearing</h2><ol><li><em>Tap a bearing</em> (anywhere on the ray, or the small circle at its base) to
+select it.</li><li><em>A round handle appears at its tip.</em> If the tip is off screen, the handle
+sits at the last point you can reach.</li><li><em>Press and hold the handle and drag along the line</em>: out to lengthen, back
+to shorten. Sideways movement is ignored, so the heading cannot change.</li></ol><div class=shots><figure class=shot><img src=/tritrack-site/screens/iphone-6.9/bearing-selected.png alt="A bearing tapped and selected. The small round dot at the far end of the ray is the handle; it appears only while a bearing is selected." loading=lazy><figcaption>A bearing tapped and selected. The small round dot at the far end of the ray is the handle; it appears only while a bearing is selected.</figcaption></figure><figure class=shot><img src=/tritrack-site/screens/iphone-6.9/bearing-dragged.png alt="Mid-drag. The ray and its wedge have extended and the readout at the top names the length. The crosshair is not part of the app: it is where the tool that generates these pictures is holding its finger." loading=lazy><figcaption>Mid-drag. The ray and its wedge have extended and the readout at the top names the length. The crosshair is not part of the app: it is where the tool that generates these pictures is holding its finger.</figcaption></figure></div><p>While you drag, the readout shows <b class=app-string>Drawn to</b>
+and the distance.
+Stretch several bearings and look where their wedges overlap.</p><h2 id=a-longer-ray-is-a-wider-one>A longer ray is a wider one</h2><p>A bearing&rsquo;s uncertainty is an angle, and an angle covers more ground the
+farther out you go. A five-degree cone spans about 35 m at 400 m and close to
+900 m at 10 km. That is why the wedge widens as you drag, and why two long
+wedges crossing at a shallow angle say much less than their center lines
+suggest. <em>Read the crossing from where the wedges overlap, not where the lines
+meet.</em></p><h2 id=lengths-are-not-saved>Lengths are not saved</h2><p>A drawn length is display only: not saved, exported or synced. To put lengths
+back, double-tap a tip, or use <b class=app-string>Reset bearing lengths</b>
+in
+<b class=app-string>Layers & Filters</b>
+:
+<b class=app-string>Press and hold a selected bearing’s tip to drag its length. Lengths are for display only and reset when you leave the map.</b>
+It is gray when nothing has been dragged.</p><p>The rays on the Position tab cannot be dragged: their lengths come from the
+estimate.</p><h2 id=when-map-tiles-stop-arriving>When map tiles stop arriving</h2><p>Every map in the app, including the Position tab, says
+<b class=app-string>New map tiles are not arriving.</b>
+when the background stops filling
+in. It does not guess why (no coverage and a provider outage look the same from
+the phone), and it says what still works:
+<b class=app-string>Tiles already downloaded still draw, and recording a bearing does not need the map service.</b></p><h2 id=which-map-you-see>Which map you see</h2><p>While you have a connection, the map comes from USGS (The National Map) inside
+the United States and from Esri everywhere else. Both are free to look at, and
+TriTrack keeps what it draws in memory only: nothing from them is saved to the
+phone.</p><p>Inside the United States, <b class=app-string>Layers & Filters</b>
+has a section
+<b class=app-string>MAP</b>
+→ <b class=app-string>Online map</b>
+with a <b class=app-string>USGS</b>
+button
+and an <b class=app-string>Esri</b>
+button:
+<b class=app-string>In the United States: USGS's maps (free and public), or Esri's.</b>
+Outside the United States there is nothing to choose:
+<b class=app-string>Outside the United States the online map is Esri's.</b></p><figure class=shot><img src=/tritrack-site/screens/iphone-6.9/layers-and-filters.png alt="The Layers & Filters sheet, opened from the layers button on the Map tab. The MAP section is first: which online map to draw, with USGS and Esri as the two choices in the United States." loading=lazy><figcaption>The Layers & Filters sheet, opened from the layers button on the Map tab. The MAP section is first: which online map to draw, with USGS and Esri as the two choices in the United States.</figcaption></figure><p>Who made each of these maps, and the credit each asks for, is on
+<a href=../../data-credits/>Data credits</a>.</p><p>The switch on the Map tab, and on Take on map, has two choices:
+<b class=app-string>Terrain</b>
+and <b class=app-string>Satellite</b>
+. There is no street map.
+What you can download is Topo and Satellite (below).</p><h3 id=getting-back-to-the-study-area>Getting back to the study area</h3><p>The Map has buttons down its right-hand side. The
+<b class=app-string>Center on my location</b>
+button is one of them; the button just
+below it, drawn as a dashed outline, is <b class=app-string>Show the study area</b>
+.
+It turns the map to north up and fits the project&rsquo;s whole area on the screen,
+so you can find your way back after panning off somewhere. A project with no
+area has no such button.</p><figure class=shot><img src=/tritrack-site/screens/iphone-6.9/map.png alt="The Map tab. Down the right-hand side: Layers & filters, Measure distance & bearing, Center on my location and, fourth, Show the study area, the dashed outline." loading=lazy><figcaption>The Map tab. Down the right-hand side: Layers & filters, Measure distance & bearing, Center on my location and, fourth, Show the study area, the dashed outline.</figcaption></figure><h2 id=downloading-map-tiles-for-offline-use>Downloading map tiles for offline use</h2><p>Maps for use with no connection are downloaded for <em>the project&rsquo;s area</em>, the
+one its owner drew when setting the project up, and for nothing else. Every
+member of the project downloads it onto their own phone, on wifi. To cover more
+ground, the project&rsquo;s owner makes the area bigger in <b class=app-string>Edit project</b>
+and everyone downloads again.</p><p>Open <b class=app-string>More</b>
+→ <b class=app-string>Manage Offline Maps</b>
+→
+<b class=app-string>Manage on map</b>
+and tap <b class=app-string>Download</b>
+. The app asks you to
+<b class=app-string>Keep TriTrack open</b>
+until it finishes, and then a sheet titled
+<b class=app-string>Download the project's area</b>
+names the project and lists what can
+be downloaded as tick boxes, each with its size:</p><ul><li><b class=app-string>Topo (contour lines and shading)</b>
+, ticked to begin with.</li><li><b class=app-string>Satellite</b>
+, ticked to begin with, down to zoom 16.</li><li><b class=app-string>Sharper satellite, to zoom 17</b>
+, not ticked to begin with, and
+with its own size added, which the box shows: it makes the download a good
+deal larger, which is why it is a choice.</li><li><b class=app-string>Elevation, for the viewshed</b>
+, ticked to begin with.</li></ul><p>There is no downloaded street map. Under the boxes, a line that begins
+<b class=app-string>In all</b>
+gives the total size and the most map requests the
+download can cost. <em>Ticking or unticking a box starts nothing</em>; only the
+<b class=app-string>Download</b>
+button at the bottom of the sheet does. A download of a
+great many tiles stops to ask first, under the heading
+<b class=app-string>This is a very large download</b>
+, with how many tiles, how big, and
+how long it could take, and <b class=app-string>Cancel</b>
+to go back and tick less. The
+downloaded maps come from MapTiler, and they are the only part of the app that
+asks MapTiler for anything.</p><figure class=shot><img src=/tritrack-site/screens/iphone-6.9/offline-download-sheet.png alt="The Download the project's area sheet on the Offline Data Map. Each map layer is a tick box with its size, Sharper satellite starts unticked, and the line under the boxes gives the total and the number of map requests." loading=lazy><figcaption>The Download the project's area sheet on the Offline Data Map. Each map layer is a tick box with its size, Sharper satellite starts unticked, and the line under the boxes gives the total and the number of map requests.</figcaption></figure><p>With no project open, or a project that has no area yet, the button says why:
+<b class=app-string>Maps are downloaded for a project's area. Open a project first.</b>
+and
+<b class=app-string>Maps are downloaded for a project's area, and this project has no area yet. Its owner draws one when editing the project.</b></p><p>If some tiles do not arrive, the card says how many:
+<b class=app-string>Retry asks only for the ones still missing — whatever did arrive is already on this device.</b></p><h3 id=where-the-saved-map-meets-the-online-one>Where the saved map meets the online one</h3><p>Inside a downloaded area the map shows the saved maps, which need no
+connection, so viewing it there costs nothing. Outside it, the online map
+shows while you have a connection. Two things follow.</p><ul><li><em>With no connection, the map is gray past the edge of the saved area.</em> The
+app does not stretch the saved tiles beyond where you downloaded them, so the
+gray edge is the honest edge of what you have. Check it before you go.</li><li><em>If you want the online map inside the saved area too</em>, turn on
+<b class=app-string>Online map in saved areas</b>
+in <b class=app-string>Layers & Filters</b>
+:
+<b class=app-string>On: the online map shows over saved areas too, while there is a connection.</b>
+It starts off each time the app opens:
+<b class=app-string>Off: where your project's area was downloaded, the saved maps show, and need no connection.</b>
+With no new tiles arriving it is grayed out and says
+<b class=app-string>New map tiles are not arriving, so the saved maps are shown.</b></li></ul><h3 id=erasing-downloaded-maps>Erasing downloaded maps</h3><p><b class=app-string>Erase</b>
+, beside <b class=app-string>Download</b>
+on the
+<b class=app-string>Offline Data Map</b>
+, is the one place you draw a shape. It removes
+the downloaded maps and elevation inside it, except what a saved area still
+needs. A saved area that lies outside every project&rsquo;s area on the phone can be
+deleted but not updated:
+<b class=app-string>Outside every project's area on this device. Maps are downloaded only for a project's area, so this one can be deleted but not updated.</b></p></article></main><footer class=site><p>TriTrack — radio-telemetry field data collection.
+<a href=/tritrack-site/data-credits/>Data credits</a></p></footer></body></html>

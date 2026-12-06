@@ -1,0 +1,52 @@
+<svg width="175pt" height="317pt"
+ viewBox="0.00 0.00 175.00 317.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 312.64)">
+<title>JoinRequest</title>
+<!-- ask -->
+<g id="node1" class="node">
+<title>ask</title>
+<path fill="none" stroke="black" d="M137.93,-308.64C137.93,-308.64 28.88,-308.64 28.88,-308.64 22.87,-308.64 16.88,-302.64 16.88,-296.64 16.88,-296.64 16.88,-270.48 16.88,-270.48 16.88,-264.48 22.88,-258.48 28.88,-258.48 28.88,-258.48 137.93,-258.48 137.93,-258.48 143.93,-258.48 149.93,-264.48 149.93,-270.48 149.93,-270.48 149.93,-296.64 149.93,-296.64 149.93,-302.64 143.93,-308.64 137.93,-308.64"/>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-286.21" font-family="Helvetica,Arial,sans-serif" font-size="13.00">You</text>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-271.21" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ask with the code</text>
+</g>
+<!-- waiting -->
+<g id="node2" class="node wait">
+<title>waiting</title>
+<path fill="none" stroke="black" d="M154.8,-222.48C154.8,-222.48 12,-222.48 12,-222.48 6,-222.48 0,-216.48 0,-210.48 0,-210.48 0,-184.32 0,-184.32 0,-178.32 6,-172.32 12,-172.32 12,-172.32 154.8,-172.32 154.8,-172.32 160.8,-172.32 166.8,-178.32 166.8,-184.32 166.8,-184.32 166.8,-210.48 166.8,-210.48 166.8,-216.48 160.8,-222.48 154.8,-222.48"/>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-200.05" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Nothing on your device</text>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-185.05" font-family="Helvetica,Arial,sans-serif" font-size="13.00">changes yet</text>
+</g>
+<!-- ask&#45;&gt;waiting -->
+<g id="edge1" class="edge">
+<title>ask&#45;&gt;waiting</title>
+<path fill="none" stroke="black" d="M83.4,-258.22C83.4,-250.78 83.4,-242.44 83.4,-234.4"/>
+<polygon fill="black" stroke="black" points="86.9,-234.49 83.4,-224.49 79.9,-234.49 86.9,-234.49"/>
+</g>
+<!-- decide -->
+<g id="node3" class="node">
+<title>decide</title>
+<path fill="none" stroke="black" d="M143.18,-136.32C143.18,-136.32 23.62,-136.32 23.62,-136.32 17.62,-136.32 11.62,-130.32 11.62,-124.32 11.62,-124.32 11.62,-98.16 11.62,-98.16 11.62,-92.16 17.62,-86.16 23.62,-86.16 23.62,-86.16 143.18,-86.16 143.18,-86.16 149.18,-86.16 155.18,-92.16 155.18,-98.16 155.18,-98.16 155.18,-124.32 155.18,-124.32 155.18,-130.32 149.18,-136.32 143.18,-136.32"/>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-113.89" font-family="Helvetica,Arial,sans-serif" font-size="13.00">An owner</text>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-98.89" font-family="Helvetica,Arial,sans-serif" font-size="13.00">approves or rejects</text>
+</g>
+<!-- waiting&#45;&gt;decide -->
+<g id="edge2" class="edge">
+<title>waiting&#45;&gt;decide</title>
+<path fill="none" stroke="black" d="M83.4,-172.06C83.4,-164.62 83.4,-156.28 83.4,-148.24"/>
+<polygon fill="black" stroke="black" points="86.9,-148.33 83.4,-138.33 79.9,-148.33 86.9,-148.33"/>
+</g>
+<!-- arrive -->
+<g id="node4" class="node">
+<title>arrive</title>
+<path fill="none" stroke="black" d="M149.93,-50.16C149.93,-50.16 16.88,-50.16 16.88,-50.16 10.87,-50.16 4.88,-44.16 4.88,-38.16 4.88,-38.16 4.88,-12 4.88,-12 4.88,-6 10.88,0 16.88,0 16.88,0 149.93,0 149.93,0 155.93,0 161.93,-6 161.93,-12 161.93,-12 161.93,-38.16 161.93,-38.16 161.93,-44.16 155.93,-50.16 149.93,-50.16"/>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-27.73" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Your device finds out,</text>
+<text xml:space="preserve" text-anchor="middle" x="83.4" y="-12.73" font-family="Helvetica,Arial,sans-serif" font-size="13.00">next time it checks</text>
+</g>
+<!-- decide&#45;&gt;arrive -->
+<g id="edge3" class="edge">
+<title>decide&#45;&gt;arrive</title>
+<path fill="none" stroke="black" d="M83.4,-85.9C83.4,-78.46 83.4,-70.12 83.4,-62.08"/>
+<polygon fill="black" stroke="black" points="86.9,-62.17 83.4,-52.17 79.9,-62.17 86.9,-62.17"/>
+</g>
+</g>
+</svg>
