@@ -1,0 +1,128 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=color-scheme content="light dark"><title>Truth points · TriTrack</title><meta name=description content="Recording where the animal or the tag actually turned out to be, correcting one afterwards, and what comes out in the export."><link rel=stylesheet href=/tritrack-site/style.css></head><body><a class=skip-link href=#main>Skip to content</a><header class=site-header><div class=container><a class=brand-link href=/tritrack-site/ aria-label="TriTrack home"><picture><source media="(max-width: 600px)" srcset=/tritrack-site/brand/nau-mark-header.png><img src=/tritrack-site/brand/nau-wordmark-header.png alt="Northern Arizona University">
+</picture><span class=brand-divider></span>
+<span class=brand-name>TriTrack</span></a><div class=menu-wide><nav class=site-nav aria-label=Main><a href=/tritrack-site/how-it-works/>How it works</a>
+<a href=/tritrack-site/features/>Features</a>
+<a href=/tritrack-site/docs/ class=active aria-current=page>Guide</a>
+<a href=/tritrack-site/support/>Support</a>
+<a href=/tritrack-site/privacy/>Privacy</a>
+<a href=/tritrack-site/about/>About</a></nav></div><div class="header-cta menu-wide"><a class="btn btn-gold btn-sm" href="mailto:michael.shafer@nau.edu?subject=TriTrack%20beta">Join the beta</a></div><details class=menu-phone><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</summary><div class=menu-phone-panel><nav class=site-nav aria-label=Main><a href=/tritrack-site/how-it-works/>How it works</a>
+<a href=/tritrack-site/features/>Features</a>
+<a href=/tritrack-site/docs/ class=active aria-current=page>Guide</a>
+<a href=/tritrack-site/support/>Support</a>
+<a href=/tritrack-site/privacy/>Privacy</a>
+<a href=/tritrack-site/about/>About</a></nav><a class="btn btn-gold" href="mailto:michael.shafer@nau.edu?subject=TriTrack%20beta">Join the beta</a></div></details></div></header><main id=main><section class="banner banner-map"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="/tritrack-site/maps/truth-wide-satellite_hu_9d40f52b7bfb2b84.jpg 900w, /tritrack-site/maps/truth-wide-satellite_hu_1900a7d5fb78a19f.jpg 1500w, /tritrack-site/maps/truth-wide-satellite_hu_a709b75b515c75cb.jpg 2064w" sizes=100vw><img class=banner-bg src=/tritrack-site/maps/truth-wide-terrain_hu_daf52d2fb5ca6ada.jpg srcset="/tritrack-site/maps/truth-wide-terrain_hu_daf52d2fb5ca6ada.jpg 900w, /tritrack-site/maps/truth-wide-terrain_hu_1d57af2aa0985426.jpg 1500w, /tritrack-site/maps/truth-wide-terrain_hu_1615d39431d2e89c.jpg 2064w" sizes=100vw width=900 height=375 alt></picture><div class=banner-overlay></div><div class=banner-inner><span class=eyebrow>User guide</span><h1>Truth points</h1><p>Recording where the animal or the tag actually turned out to be, correcting one afterwards, and what comes out in the export.</p></div></section><div class=page-body><div class=container><div class=guide-layout><nav class="guide-nav guide-nav-side" aria-label="User guide"><span class=eyebrow>Getting started</span>
+<a href=/tritrack-site/docs/quick-start/>Quick start</a>
+<a href=/tritrack-site/docs/setting-up-a-project/>Setting up a project</a>
+<a href=/tritrack-site/docs/joining-a-project/>Joining a project</a>
+<a href=/tritrack-site/docs/projects-members-and-roles/>Projects, members and roles</a>
+<span class=eyebrow>In the field</span>
+<a href=/tritrack-site/docs/recording-a-bearing/>Recording a bearing</a>
+<a href=/tritrack-site/docs/managing-your-tags/>Your tags, and a project's tags</a>
+<a href=/tritrack-site/docs/comparing-bearings-on-the-map/>Comparing bearings on the map</a>
+<a href=/tritrack-site/docs/truth-points/ class=on aria-current=page>Truth points</a>
+<a href=/tritrack-site/docs/the-viewshed/>The viewshed</a>
+<a href=/tritrack-site/docs/estimating-a-position/>Estimating a position</a>
+<span class=eyebrow>Your data</span>
+<a href=/tritrack-site/docs/sync/>Sync</a>
+<a href=/tritrack-site/docs/getting-your-data-out/>Getting your data out</a>
+<span class=eyebrow>The method</span>
+<a href=/tritrack-site/docs/how-the-estimate-is-calculated/>How the estimate is calculated</a>
+<a href=/tritrack-site/docs/the-mathematics-of-the-estimate/>The mathematics of the estimate</a></nav><div><article class=prose><p>A truth point records where somebody physically found the animal, the tag, or
+both. It is the yardstick for checking estimates against, so it never feeds an
+estimate itself: TriTrack keeps it apart from bearings.</p><h2 id=recording-one>Recording one</h2><figure class=shot><picture><source media="screen and (prefers-color-scheme: dark)" srcset=/tritrack-site/screens/iphone-6.9/record-truth-dark.png><img src=/tritrack-site/screens/iphone-6.9/record-truth.png alt="The record screen with the Truth tab chosen. What was found and the precision are the two fields that decide what the point means." loading=lazy></picture><figcaption>The record screen with the Truth tab chosen. What was found and the precision are the two fields that decide what the point means.</figcaption></figure><p>On the Record tab, pick <b class=app-string>Truth</b>
+and the tag. Then two fields:</p><ul><li><em><b class=app-string>WHAT WAS FOUND</b>
+</em>: <b class=app-string>Animal + tag</b>
+,
+<b class=app-string>Animal only</b>
+or <b class=app-string>Tag only</b>
+. As the screen says,
+<b class=app-string>Only "animal + tag" checks a bearing estimate of a live tagged animal. A tag on its own may have been shed.</b></li><li><em><b class=app-string>PRECISION</b>
+</em>: a radius, required, in meters or feet as
+<b class=app-string>Units</b>
+in <b class=app-string>Layers & Filters</b>
+is set.
+<b class=app-string>Save truth point</b>
+stays gray until it is above zero. On a GPS
+fix it is filled in from the phone&rsquo;s accuracy, with
+<b class=app-string>Change it if you know better.</b>
+You often do: standing
+over the tag with it in your hand, type over the phone&rsquo;s ±12 m. For a pin
+placed on the map nothing is filled in:
+<b class=app-string>Not filled in for a map pin: a pin is only as close as you placed it, and imagery can be off by a few meters.</b></li></ul><p><b class=app-string>Notes (optional) — e.g. found in burrow</b>
+is for what you saw.
+<b class=app-string>Preview/Set</b>
+places the pin somewhere you could see but not stand,
+which is common here.</p><h2 id=where-they-show-up>Where they show up</h2><ul><li><em>Map</em>: a small square in the animal&rsquo;s color, labeled from
+<b class=app-string>Truth</b>
+with the tag&rsquo;s name and frequency (an estimate&rsquo;s label
+starts <b class=app-string>Estimate</b>
+). Tap it for the panel below.</li><li><em>Log</em> (<b class=app-string>More</b>
+→ <b class=app-string>Log</b>
+): a row starting
+<b class=app-string>📍 Truth point · </b>, with what was found, precision, finder and
+how the position was got.</li><li><em>Export</em>: its own file; see <a href=#what-comes-out-in-the-export>below</a>.</li></ul><h2 id=the-panel-on-the-map>The panel on the map</h2><figure class=shot><picture><source media="screen and (prefers-color-scheme: dark)" srcset=/tritrack-site/screens/iphone-6.9/truth-point-panel-dark.png><img src=/tritrack-site/screens/iphone-6.9/truth-point-panel.png alt="Tapping a truth point on the map. Everything that decides whether the point can be used is on the panel: what was found, the precision, how the position was got, and who found it." loading=lazy></picture><figcaption>Tapping a truth point on the map. Everything that decides whether the point can be used is on the panel: what was found, the precision, how the position was got, and who found it.</figcaption></figure><ul><li>What was found and the precision, side by side, because each means little
+alone.</li><li><b class=app-string>Position: </b>one of <b class=app-string>GPS fix</b>
+,
+<b class=app-string>Placed by hand on the map</b>
+, <b class=app-string>Entered by hand</b>
+or
+<b class=app-string>GPS fix, later moved by hand</b>
+.</li><li><b class=app-string>Found by: </b>the person who recorded it, not whoever last
+corrected it.</li></ul><p>An older point missing any of these says <b class=app-string>not recorded</b>
+rather than
+going blank, so nobody assumes a GPS fix or an animal-and-tag find.
+<b class=app-string>Navigate</b>
+points the Compass tab at the point, with the distance.</p><h2 id=correcting-one>Correcting one</h2><figure class=shot><picture><source media="screen and (prefers-color-scheme: dark)" srcset=/tritrack-site/screens/iphone-6.9/truth-point-edit-dark.png><img src=/tritrack-site/screens/iphone-6.9/truth-point-edit.png alt="Correcting a truth point. The position, the precision and what was found can all be changed; who found it and when cannot." loading=lazy></picture><figcaption>Correcting a truth point. The position, the precision and what was found can all be changed; who found it and when cannot.</figcaption></figure><p>Open it with <b class=app-string>Edit</b>
+on the map panel, or from the Log row&rsquo;s
+three-dot menu: <b class=app-string>Edit position / precision / what was found…</b></p><ul><li><em>Position</em>: <b class=app-string>Move on map…</b>
+and drag the pin, for a point recorded
+from a vehicle or across a fence. A moved GPS fix becomes
+<b class=app-string>GPS fix, later moved by hand</b>
+.</li><li><em>Precision</em>: if you moved the pin, the dialog warns the old figure was for
+the old spot.</li><li><em>What was found.</em></li></ul><p><em>Who found it</em> and <em>when</em> cannot be changed. Your name is still recorded
+against the edit.</p><h2 id=who-may-change-one>Who may change one</h2><p>Any contributor or owner may correct or delete <em>any</em> truth point, not only
+their own, because a wrong precision spoils everyone&rsquo;s accuracy check. A viewer
+sees <b class=app-string>Viewers cannot change or delete a truth point. Ask an owner to make you a contributor.</b>
+See <a href=../projects-members-and-roles/>roles</a>.</p><h2 id=deleting-one>Deleting one</h2><p><b class=app-string>Delete</b>
+is beside <b class=app-string>Edit</b>
+on the panel and in the Log
+menu. It asks first:
+<b class=app-string>Where the animal or tag was actually found cannot be re-measured from your desk.</b>
+<b class=app-string>Deleting removes it from accuracy checks, the map, the Log and the CSV export, on every device once they sync.</b>
+<b class=app-string>You can undo it straight after.</b>
+The undo restores the same point,
+with its finder and history.</p><h2 id=what-comes-out-in-the-export>What comes out in the export</h2><p>The CSV export is one zip, and a project with truth points gets a
+<code>truth_points.csv</code> in it, one row per point. The columns to know:</p><ul><li><code>found_kind</code>: <code>animal_and_collar</code>, <code>animal_only</code> or <code>collar_only</code>. Filter on
+this before computing anything.</li><li><code>precision_m</code>: the radius; never empty.</li><li><code>position_source</code>: <code>gps_fix</code>, <code>manual_pin</code>, <code>gps_fix_adjusted</code> or
+<code>manual_entry</code> (empty for points older than the field). It tells measurements
+from map readings.</li><li><code>found_by</code>: the finder&rsquo;s name. Empty means none was recorded; it is never
+filled from the last editor.</li><li>Paired tag columns: the tag&rsquo;s name and frequency when the point was taken,
+and now.</li></ul><p>More on <a href=../getting-your-data-out/>getting your data out</a>.</p></article><nav class="guide-nav guide-nav-bottom" aria-label="User guide"><span class=eyebrow>More in the guide</span>
+<span class=eyebrow>Getting started</span>
+<a href=/tritrack-site/docs/quick-start/>Quick start</a>
+<a href=/tritrack-site/docs/setting-up-a-project/>Setting up a project</a>
+<a href=/tritrack-site/docs/joining-a-project/>Joining a project</a>
+<a href=/tritrack-site/docs/projects-members-and-roles/>Projects, members and roles</a>
+<span class=eyebrow>In the field</span>
+<a href=/tritrack-site/docs/recording-a-bearing/>Recording a bearing</a>
+<a href=/tritrack-site/docs/managing-your-tags/>Your tags, and a project's tags</a>
+<a href=/tritrack-site/docs/comparing-bearings-on-the-map/>Comparing bearings on the map</a>
+<a href=/tritrack-site/docs/truth-points/ class=on aria-current=page>Truth points</a>
+<a href=/tritrack-site/docs/the-viewshed/>The viewshed</a>
+<a href=/tritrack-site/docs/estimating-a-position/>Estimating a position</a>
+<span class=eyebrow>Your data</span>
+<a href=/tritrack-site/docs/sync/>Sync</a>
+<a href=/tritrack-site/docs/getting-your-data-out/>Getting your data out</a>
+<span class=eyebrow>The method</span>
+<a href=/tritrack-site/docs/how-the-estimate-is-calculated/>How the estimate is calculated</a>
+<a href=/tritrack-site/docs/the-mathematics-of-the-estimate/>The mathematics of the estimate</a></nav></div></div></div></div></main><section class=cta-banner><div class=cta-triangle></div><div class=cta-inner><div><h2>Running a radio-tracking project?</h2><p>TriTrack is in testing on iPhone and Android. Email us about your study and we will add your team to the test.</p></div><a class="btn btn-gold" href="mailto:michael.shafer@nau.edu?subject=TriTrack%20beta">Email to join the beta</a></div></section><footer class=site-footer><div class="container footer-grid" style=padding-left:28px;padding-right:28px><div><img src=/tritrack-site/brand/nau-wordmark-footer.png alt="Northern Arizona University"><div class=footer-brand-name>TriTrack</div><p>Radio-telemetry field data collection. A project of the <a href=https://dasl.nau.edu/ style=color:inherit>Dynamic and Active Systems Lab</a> at Northern Arizona University.</p></div><div><div class=footer-col-title>Guide</div><div class=footer-links><a href=/tritrack-site/docs/quick-start/>Quick start</a>
+<a href=/tritrack-site/docs/recording-a-bearing/>Recording a bearing</a>
+<a href=/tritrack-site/docs/estimating-a-position/>Estimating a position</a>
+<a href=/tritrack-site/docs/>The whole guide</a></div></div><div><div class=footer-col-title>About</div><div class=footer-links><a href=/tritrack-site/about/>About TriTrack</a>
+<a href=/tritrack-site/how-it-works/>How it works</a>
+<a href=/tritrack-site/privacy/>Privacy</a>
+<a href=/tritrack-site/data-credits/>Data credits</a>
+<a href=https://uavrt.nau.edu/>UAV-RT, drone tracking ↗</a></div></div><div><div class=footer-col-title>Support</div><div class=footer-links><a href=mailto:michael.shafer@nau.edu>michael.shafer@nau.edu</a>
+<a href=/tritrack-site/support/>Getting help</a></div></div></div><div class=footer-bottom><div class=container><span>© 2026 Dynamic and Active Systems Lab · Northern Arizona University</span>
+<span>Maps: © MapTiler © OpenStreetMap contributors · USGS The National Map · Powered by Esri · Elevation: Tilezen · Natural Earth · <a href=/tritrack-site/data-credits/>Data credits</a></span>
+<span>NAU is an Equal Opportunity/Affirmative Action Institution · <a href=https://nau.edu>nau.edu</a></span></div></div></footer></body></html>
